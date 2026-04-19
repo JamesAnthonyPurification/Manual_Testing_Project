@@ -32,4 +32,4 @@ Modules Covered:
    - A formal record of a defect/issue found during testing that prevents the software from working as expected.
 
 ## 👨‍💻 Author
-**Md. Miraj Uddin**
+**James Anthony Purification**
